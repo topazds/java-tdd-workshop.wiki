@@ -38,3 +38,23 @@
 ```cd ชื่อfolder```   เข้าสู่ path ที่ต้องการ 
 
 ```cd ..```    ออกจาก path ที่อยู่ปัจจุบันไป 1 step
+
+***
+
+### คำสั่ง GIT
+
+ดู List ของไฟล์ที่เราแก้ไขไป
+
+`git status`
+
+เพิ่มไฟล์ทั้งหมดที่มีการเปลี่ยนแปลงเข้า git staging เพื่อรอ commit ไฟล์เป็นรอบๆ
+
+`git add .`
+
+แพคงานที่มีการแก้ไขแล้ว comment ผ่านคำสั่ง -m
+
+`git commit -m "your comment"`
+
+ส่งงานที่แพคแล้วขึ้น server git
+
+`git push origin master`
